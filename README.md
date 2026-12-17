@@ -5,8 +5,8 @@
 <h1 align="center">PixGamma</h1>
 
 <p align="center">
-  Phóng to và phục hồi ảnh bằng AI trên Mac. Chạy hoàn toàn trên máy bằng GPU Apple Silicon.<br>
-  Làm cho người chụp và viết review laptop: giữ đúng chữ trên phím, kết cấu thật, màu thật.
+  Phóng to và phục hồi ảnh sắc nét trên macOS — chạy 100% trên GPU Apple Silicon.<br>
+  Giữ đúng chữ tiếng Việt, bảo toàn chất liệu thật và không bao giờ gửi ảnh lên mạng.
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <b>Tiếng Việt</b> · <a href="README.en.md">English</a> · <a href="CHANGELOG.md">Nhật ký thay đổi</a> · <a href="../../releases/latest">Tải bản mới nhất</a>
+  <b>Tiếng Việt</b> · <a href="README.en.md">English</a> · <a href="CHANGELOG.md">Nhật ký thay đổi</a> · <a href="https://phatdev.net/docs/pixgamma">Tài liệu trực tuyến</a> · <a href="../../releases/latest">Tải bản mới nhất</a>
 </p>
 
 <p align="center">

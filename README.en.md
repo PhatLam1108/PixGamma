@@ -5,8 +5,8 @@
 <h1 align="center">PixGamma</h1>
 
 <p align="center">
-  AI image upscaling and restoration for the Mac. Runs fully on-device on the Apple Silicon GPU.<br>
-  Built for people who shoot and review laptops: real keycap legends, real texture, real colour.
+  Local-first AI image upscaling and restoration for macOS — powered by your Apple Silicon GPU.<br>
+  Keep text crisp, textures true-to-life, and your photos 100% on your Mac.
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="README.md">Tiếng Việt</a> · <b>English</b> · <a href="CHANGELOG.md">Changelog (Vietnamese)</a> · <a href="../../releases/latest">Download latest</a>
+  <a href="README.md">Tiếng Việt</a> · <b>English</b> · <a href="CHANGELOG.md">Changelog (Vietnamese)</a> · <a href="https://phatdev.net/en/docs/pixgamma">Online Docs</a> · <a href="../../releases/latest">Download latest</a>
 </p>
 
 <p align="center">
